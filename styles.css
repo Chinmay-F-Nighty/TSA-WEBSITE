@@ -1,0 +1,48 @@
+body {
+  background-color: whitesmoke;
+}
+
+h1 {
+  display: flex;
+  justify-content: center;
+  background-color: oldlace;
+  padding: 15px;
+  border-radius: 8px; 
+}
+h2 {
+  display: flex;
+  justify-content: center;
+}
+.side_bar {
+  display: flex;
+  width: 10%;
+  background-color: #D3D3D3;
+  justify-content: left;
+  height: 100%;
+}
+.modulerow {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 15px;
+}
+.modules {
+  background-color: white;
+  border: 5px solid black;
+  border-radius: 15px;
+}
+.modules p {
+  text-indent:1em;
+  margin-left: 5px;
+}
+.Mfooter {
+  background-color: bisque;
+  padding: 5px;
+  margin-top: 60px;
+  align-items: bas;
+  font-size: 12px;
+}
+.Mimage {
+  display: block;
+  margin: 0 auto;
+  width: 100%;
+}
